@@ -26,3 +26,5 @@ The logic works as follows:
 ## Lodging start/end logic
 
 During a lockout, police users can add their own events to a move. The form becomes active when the move has received the lodging start event from the suppliers, and becomes inactive when the lodging end event is received.
+
+A handover for the second journey can be recorded once the lodging start event is received, but will remain if not recorded even if the lodging end event is received. Once it's possible to record the handover for the second journey, it's no longer possible to record the handover for the first journey (if this was forgotten about for example).
