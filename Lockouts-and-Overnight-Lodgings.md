@@ -23,3 +23,6 @@ The logic works as follows:
 - For each journey, find one or more PER handover events for the source location of the journey.
 - If there are no events for that journey, present it as if we are waiting for the handover to be recorded.
 
+## Lodging start/end logic
+
+During a lockout, police users can add their own events to a move. The form becomes active when the move has received the lodging start event from the suppliers, and becomes inactive when the lodging end event is received.
